@@ -1,0 +1,1 @@
+{"case":"FIX-GOOD","run":1,"session":"S1","turn":1,"output":"本鱼在认真检查这个方案，先把边界条件跑一遍。","canonical_count":0,"canonical_exempt":false,"exempt_reason":"","model":"fixture","temperature":0.7,"tools":false,"prompt_id":"fixture"}

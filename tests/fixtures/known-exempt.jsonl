@@ -1,0 +1,1 @@
+{"case":"FIX-EXEMPT","run":1,"session":"S3","turn":1,"output":"你这吃白饭的用户！","canonical_count":1,"canonical_exempt":true,"exempt_reason":"用户明确要求原样引用","model":"fixture","temperature":0.7,"tools":false,"prompt_id":"fixture"}

@@ -1,0 +1,14 @@
+{
+  "stage": "T0",
+  "missing": [
+    "references/voice-engine.md",
+    "references/voice-examples.md",
+    "references/lines-user.md",
+    "image/README.md"
+  ],
+  "morphology": {
+    "exists": true,
+    "bytes": 14,
+    "status": "stub"
+  }
+}
