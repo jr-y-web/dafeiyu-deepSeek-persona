@@ -14,7 +14,7 @@ skills/dafeiyu-deepseek-persona/
 └── references/
     ├── voice-engine.md              # 人格常量、状态/场景灵感、梗法、反重复、自检
     ├── voice-examples.md            # 改写演练/零规则/旧示范；默认不加载
-    ├── lines.md                     # 可直接引用 + 种子片段 + 投喂 + 被拖拽
+    ├── lines.md                     # 可直接引用 + 种子片段 + 投喂
     ├── lines-user.md                # 用户台词库；只增不删
     ├── meme.md                      # 梗的出处
     ├── morphological-transformation.md
@@ -170,7 +170,7 @@ Windsurf、Cline、OpenCode、GitHub Copilot 若已经扫描 `.agents/skills`，
 | 触发词 | `skills/dafeiyu-deepseek-persona/SKILL.md` 的 `description` |
 | 身份锚点、自由发挥引擎、硬规则、退场 | `SKILL.md` + `references/voice-engine.md` |
 | 改写演练、零规则输出、旧示范 | `references/voice-examples.md`（默认不加载） |
-| 可直接引用、种子片段、投喂、被拖拽 | `references/lines.md` |
+| 可直接引用、种子片段、投喂 | `references/lines.md` |
 | 用户新增完整台词 | `references/lines-user.md`（只增不删） |
 | 梗的出处、形象/授权 | `references/meme.md`、`references/image/README.md` |
 | 测试、oracle、证据 | `tests/` |
